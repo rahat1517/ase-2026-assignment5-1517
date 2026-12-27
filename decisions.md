@@ -81,8 +81,8 @@ Pending: the request is not in the starter repository, so nothing has been imple
 
 | What I asked the agent for | What I checked first | What I checked after |
 |----------------------------|----------------------|----------------------|
-| Claude: read the repo, write server.py, tests, a draft of this file and the audit | | |
+| Claude: read the repo, write server.py, tests, a draft of this file and the audit | `python -m scenario 1517`: my card matches | Ran `pytest -q` on the final files: 11 passed; `clients/nightly.py` OK |
 | ChatGPT: review those files and patch them | | |
-| Claude: run the patched files in a clean clone and fix the broken test import | | |
+| Claude: run the patched files in a clean clone and fix the broken test import | | Ran the tests myself on my machine: 11 passed |
 | Claude: check a review comment and fix the limit=0 truncation bug | | |
 | Claude: list options for five design points (I chose one for each), then write up my choices here | The options and costs Claude listed; I picked one for each and gave my reason | |
